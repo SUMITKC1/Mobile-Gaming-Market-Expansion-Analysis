@@ -6,7 +6,7 @@ A data-driven project analyzing mobile gaming markets using Kaggle datasets and 
 ```
 .
 ├── data/
-│   └── market_data.csv          # placeholder, replace with Kaggle dataset
+│   └── ....csv
 ├── notebooks/
 │   └── market_analysis.ipynb    # EDA + cohort analysis + segmentation + KPIs
 ├── dashboards/
