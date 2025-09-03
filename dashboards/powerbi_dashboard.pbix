@@ -1,0 +1,8 @@
+Placeholder Power BI file. Open Power BI Desktop and replace this with your built dashboard.
+Suggested visuals:
+- DAU/MAU over time by region & platform
+- ARPU and ARPPU by region
+- Funnel (MAU -> paying users) conversion
+- Feature adoption rate distribution
+- Revenue and LTV by cohort
+Data source: data/market_data.csv

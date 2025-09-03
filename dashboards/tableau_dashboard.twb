@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workbook original-version="18.1">
+	<document-format-change version="18.1"/>
+	<external-extracts/>
+	<worksheets>
+		<worksheet name="Market KPIs Placeholder"/> 
+	</worksheets>
+	<dashboard name="Mobile Gaming Market Dashboard">
+		<display-hide-all-sheets value="true"/>
+		<caption>Placeholder: Visualize DAU/MAU, ARPU, ARPPU, funnel drop-offs, regional performance.</caption>
+	</dashboard>
+</workbook>

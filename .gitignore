@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (keep sample CSV but ignore large/raw data)
+*.parquet
+*.feather
+*.tsv
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.bz2
+*.7z
+
+# Logs and temp
+*.log
+logs/
+.tmp/
+
+# Power BI and Tableau backups/lock files
+~$*.pbix
+~$*.twb
+*.twb.tsbak
+
+# IDE settings
+.vscode/
+.idea/
